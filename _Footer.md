@@ -1,0 +1,1 @@
+The US National Fire Danger Rating System Version 4.0 Calculator
