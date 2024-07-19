@@ -1,0 +1,1 @@
+The Growing Season Index is a weather-based phenology index that is used to estimate live fuel moisture.
